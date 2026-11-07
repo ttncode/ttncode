@@ -1,4 +1,4 @@
-# Hi, I'm Truong Trung Nghia 👋
+# Truong Trung Nghia 👋
 
 🚀 **Software Engineer 🇻🇳** | 🤖 **Building AI-Powered Web & Mobile Apps**
 
