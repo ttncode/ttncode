@@ -1,6 +1,6 @@
 # Truong Trung Nghia 👋
 
-🚀 **Software Engineer 🇻🇳** | 🤖 **Building AI-Powered Web & Mobile Apps**
+🚀 **Software Engineer 🇻🇳** | 🤖 **AI-native Builder**
 
 > Building scalable systems that solve real business problems.
 
