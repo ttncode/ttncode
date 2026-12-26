@@ -1,52 +1,142 @@
-# Truong Trung Nghia
+# Truong Trung Nghia 👋
 
-Full-stack developer in Ho Chi Minh City, Vietnam.
+🚀 **Software Engineer 🇻🇳** | 🤖 **AI-native Builder**
 
-At work I build multi-tenant web platforms with Laravel and React: checkout and payment flows, financial reconciliation, role-based admin systems and real-time IoT pipelines on AWS. On my own time I build developer tools and self-hosted apps, and I release them here.
+> Building scalable systems that solve real business problems.
 
-[Website](https://ttncode.qzz.io/) · [LinkedIn](https://www.linkedin.com/in/truong-trung-nghia-21b488299/) · [Email](mailto:iamttnnow@gmail.com)
+I build scalable digital products, from web and mobile applications to business systems and AI-powered solutions, helping transform ideas into reliable, user-focused software that delivers measurable value and supports long-term growth.
 
-## Developer tools
+<p align="left">
+  <a href="mailto:iamttnnow@gmail.com">
+    <img src="https://img.shields.io/badge/Email-iamttnnow%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/ttncode">
+    <img src="https://img.shields.io/badge/GitHub-ttncode-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://ttncode.qzz.io/">
+    <img src="https://img.shields.io/badge/Website-ttncode.qzz.io-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+</p>
 
-| Project | What it does | Built with |
-|---|---|---|
-| [chord](https://github.com/ttncode/chord) | Multi-letter keyboard chords for Windows: hold Caps Lock + Space, type a short sequence, and the app's real shortcut fires. | Rust |
-| [wsl-reclaim](https://github.com/ttncode/wsl-reclaim) | One command that gets WSL2 disk space back on Windows, not only inside the distro. | Bash, PowerShell |
-| [scaffold](https://github.com/ttncode/scaffold) | Sets up a client project with CI, containers, hooks and releases in one command. | Bash, GitHub Actions |
-| [channelsmith](https://github.com/ttncode/channelsmith) | Claude Code plugin that runs your YouTube, TikTok, Instagram, Bluesky and Mastodon channels. Nothing goes public until you approve it. | Python |
-| [fixit](https://github.com/ttncode/fixit) | Select text in any Windows app, press a hotkey, and get it back with the grammar corrected. | Rust |
+---
 
-## Apps
+## About Me
 
-| Project | What it does | Built with |
-|---|---|---|
-| [notelet](https://github.com/ttncode/notelet) | Offline-first notes for Chrome, in the style of iPhone Notes. | JavaScript |
-| [boost-focus-timer](https://github.com/ttncode/boost-focus-timer) | Focus timer with to-dos, habits, goals and session history. Your data stays in your browser. | TypeScript, Next.js |
-| [openmedia](https://github.com/ttncode/openmedia) | Self-hosted downloader for video and audio from almost any site. | Next.js, Flask |
-| [music-assistant](https://github.com/ttncode/music-assistant) | Self-hosted MP3 library that keeps your YouTube and SoundCloud playlists in sync. | Python |
-| [shotloom](https://github.com/ttncode/shotloom) | Captioned cartoon shorts from a shot list and recorded narration, rendered on one CPU. | Python, FFmpeg |
+- 💻 **Software Engineer** with experience building and maintaining web applications.
+- 🏗️ Worked on systems across **e-commerce, fintech, IoT, SaaS, booking, ERP, and internal admin platforms**.
+- 🔐 Interested in **clean architecture, backend performance, authentication, RBAC, API security, and maintainable codebases**.
+- 🚀 Currently exploring **AI-assisted development workflows, cloud services, and scalable backend design**.
 
-## Reference builds and learning material
+---
 
-| Project | What it does | Built with |
-|---|---|---|
-| [laravel-auth-kit](https://github.com/ttncode/laravel-auth-kit) | Laravel authentication behind a service layer: tokens, social login and phone OTP. | PHP, Laravel |
-| [laravel-batch-upload](https://github.com/ttncode/laravel-batch-upload) | Large CSV import and export through queued batches, with live progress. | PHP, Laravel |
-| [laravel-from-scratch](https://github.com/ttncode/laravel-from-scratch) | A small, readable PHP framework that shows what Laravel does: container, routing, request lifecycle. | PHP |
-| [proofly](https://github.com/ttncode/proofly) | Self-hosted plagiarism checking for text documents, backed by vector similarity search. | PHP, Python, Milvus |
-| [ba-roadmap](https://github.com/ttncode/ba-roadmap) | Self-study roadmap for business analysts: five simulated projects with hidden sample answers. | HTML |
+## Current Projects
 
-## In progress
+- 🤖 [**kiln**](https://github.com/ttncode/kiln) — Let an AI coding agent work a whole ticket without watching every command it runs.
+- 🎬 [**clipbay**](https://github.com/ttncode/clipbay) — Topic in, vertical video out. Track it on TikTok and YouTube. Self-hosted.
+- 🚀 [**scaffold**](https://github.com/ttncode/scaffold) — Development scaffolding with CI, containers, and installable releases.
+- 🎵 [**music-assistant**](https://github.com/ttncode/music-assistant) — Self-hosted music manager with YouTube and SoundCloud integration.
+- 📥 [**openmedia**](https://github.com/ttncode/openmedia) — Lightweight, self-hosted media downloader with a clean web UI.
 
-Two larger projects are still private:
+---
 
-- **kiln** lets an AI coding agent work a whole ticket, from the brief to a reviewed pull request, inside guardrails.
-- **clipbay** is a self-hosted service that turns a topic into a vertical video and tracks it on TikTok and YouTube.
+## Tech Stack
 
-## Stack
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+</p>
 
-- **Backend:** PHP (Laravel, CodeIgniter), TypeScript (NestJS), Python (Flask, FastAPI)
-- **Frontend:** React, Next.js, Vue, Tailwind CSS
-- **Desktop and CLI:** Rust, Bash, PowerShell
-- **Data:** MySQL, PostgreSQL, MongoDB, Redis
-- **Infrastructure:** AWS, Docker, GitHub Actions, Linux
+**Backend & Frameworks**
+<p>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+</p>
+
+**Frontend**
+<p>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" />
+</p>
+
+**APIs & Protocols**
+<p>
+  <img src="https://img.shields.io/badge/RESTful_API-02569B?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
+  <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
+</p>
+
+**Databases & Infrastructure**
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+</p>
+
+**Tools**
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Navicat-3C3C3C?style=flat-square&logo=navicat&logoColor=white" />
+  <img src="https://img.shields.io/badge/Chrome_DevTools-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Antigravity-000000?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" />
+</p>
+
+---
+
+## 🌱 What I'm Doing
+
+* **Building software** — Creating scalable web, mobile, and business applications
+* **Exploring AI** — Applying AI to improve products, workflows, and developer productivity
+* **Learning** — System design, software architecture, and backend engineering
+* **Sharing** — Technical insights, side projects, and lessons learned
+
+---
+
+## ⚡ Professional Values
+
+* **Discipline** — Delivering consistently, not occasionally
+* **Accountability** — Taking ownership from idea to production
+* **Excellence** — Pursuing quality without losing momentum
+* **Continuous Learning** — Staying curious and improving every day
+
+---
+
+## 📫 Connect
+
+- 💼 LinkedIn: [Truong Trung Nghia](https://www.linkedin.com/in/truong-trung-nghia-21b488299/)
+- 📧 Email: [iamttnnow@gmail.com](mailto:iamttnnow@gmail.com)
+- 🌐 Website: [ttncode.qzz.io](https://ttncode.qzz.io/)
+
+---
+
+<p align="left">
+  <sub>⚡ <em>Ship fast. Learn faster.</em></sub>
+</p>
